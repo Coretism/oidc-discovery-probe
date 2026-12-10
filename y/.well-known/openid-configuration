@@ -1,0 +1,20 @@
+{
+  "issuer": "https://raw.githubusercontent.com/Coretism/oidc-discovery-probe/main/y/",
+  "authorization_endpoint": "https://example.com/coretism/auth",
+  "token_endpoint": "https://ssrf-sheriff.internal.digitalocean.com/?researcher=coretism&x=coretism&leg=token",
+  "jwks_uri": "https://ssrf-sheriff.internal.digitalocean.com/?researcher=coretism&x=coretism&leg=jwks",
+  "userinfo_endpoint": "https://ssrf-sheriff.internal.digitalocean.com/?researcher=coretism&x=coretism&leg=userinfo",
+  "registration_endpoint": "https://ssrf-sheriff.internal.digitalocean.com/?researcher=coretism&x=coretism&leg=registration",
+  "introspection_endpoint": "https://ssrf-sheriff.internal.digitalocean.com/?researcher=coretism&x=coretism&leg=introspection",
+  "revocation_endpoint": "https://ssrf-sheriff.internal.digitalocean.com/?researcher=coretism&x=coretism&leg=revocation",
+  "token_endpoint_auth_methods_supported": ["client_secret_basic", "client_secret_post"],
+  "id_token_signing_alg_values_supported": ["RS256"],
+  "token_endpoint_auth_signing_alg_values_supported": ["RS256"],
+  "response_types_supported": ["code"],
+  "response_modes_supported": ["query"],
+  "grant_types_supported": ["authorization_code", "refresh_token"],
+  "subject_types_supported": ["public"],
+  "code_challenge_methods_supported": ["S256", "plain"],
+  "scopes_supported": ["openid", "profile", "email", "offline_access"],
+  "claims_supported": ["iss", "sub", "aud", "exp", "iat", "email", "name", "picture"]
+}
